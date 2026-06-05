@@ -296,7 +296,7 @@ public class Biblioteca {
                     //CHAMANDO A FUNÇÃO QUE SELECIONA O LIVRO ESCOLHIDO PELO USUÁRIO NA LISTA DE LIVROS
                     LivrodeCulinaria.pegarLivroCulinaria(opcao);
                     
-                    //CHAMANDO A FUNCÇÃO QUE REMOVE O LIVRO ESCOLHIDO PELO USUÁRIO
+                    //CHAMANDO A FUNÇÃO QUE REMOVE O LIVRO ESCOLHIDO PELO USUÁRIO
                     LivrodeCulinaria.removerLivroCulinaria(opcao);
                     
                     //RETORNA AO MENU DEPOIS DE REMOVER
@@ -321,7 +321,7 @@ public class Biblioteca {
                     //CHAMANDO A FUNÇÃO QUE SELECIONA O LIVRO ESCOLHIDO PELO USUÁRIO NA LISTA DE LIVROS
                     LivroDidatico.pegarLivroDidatico(opcao);
                     
-                    //CHAMANDO A FUNCÇÃO QUE REMOVE O LIVRO ESCOLHIDO PELO USUÁRIO              
+                    //CHAMANDO A FUNÇÃO QUE REMOVE O LIVRO ESCOLHIDO PELO USUÁRIO              
                     LivroDidatico.removerLivroDidatico(opcao);
                     
                     //RETORNA AO MENU DEPOIS DE REMOVER
@@ -345,7 +345,7 @@ public class Biblioteca {
                     //CHAMANDO A FUNÇÃO QUE SELECIONA O LIVRO ESCOLHIDO PELO USUÁRIO NA LISTA DE LIVROS
                     LivroDeFiccao.pegarLivroFiccao(opcao);
                     
-                    //CHAMANDO A FUNCÇÃO QUE REMOVE O LIVRO ESCOLHIDO PELO USUÁRIO     
+                    //CHAMANDO A FUNÇÃO QUE REMOVE O LIVRO ESCOLHIDO PELO USUÁRIO     
                     LivroDeFiccao.removerLivroFiccao(opcao);
                     
                     //RETORNA AO MENU DEPOIS DE REMOVER

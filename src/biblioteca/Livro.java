@@ -49,9 +49,9 @@ abstract public class Livro {
     }
 
     /**
-     * Obtém o título do livro.
+     * Obtém o número de páginas do livro.
      *
-     * @return O título do livro.
+     * @return O número de páginas do livro.
      */
     public int getNumeroDePaginas() {
         return numeroDePaginas;
